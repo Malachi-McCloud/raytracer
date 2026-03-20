@@ -1,6 +1,7 @@
 // output an image so we know our framebuffer works
 
 #include <stdio.h>
+#include "vec3.h"
 
 int main(void) {
     // Image dimensions
